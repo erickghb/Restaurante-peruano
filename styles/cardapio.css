@@ -1,0 +1,59 @@
+.menu {
+	padding: 4rem 4rem;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	background-color: #f5f2e5;
+}
+
+.menu-title {
+	display: flex;
+	justify-content: center;
+	aling-items: center;
+	flex-direction: column;
+	text-align: center;
+}
+
+.menu-pratos {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin-top: 4rem;
+}
+
+.menu-card {
+	display: flex;
+	flex-basis: calc(50% - 1rem);
+	overflow: hidden;
+}
+
+.menu-content {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-evenly;
+	padding: 2rem 1rem;
+}
+
+.menu-card-title {
+	display: flex;
+	justify-content: space-between;
+}
+
+.menu-card-price {
+	color: #f21a26;
+}
+
+.menu-image {
+	min-width: 200px;
+	height: 180px;
+	object-fit: cover;
+	border-radius: 1rem 0rem 0rem 1rem;
+}
+
+.card-divisor-line {
+	height: 1px;
+	color: black;
+	width: 100%;
+	border-bottom: 1px dashed #f21a26;
+}

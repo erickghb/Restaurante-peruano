@@ -15,12 +15,6 @@
     href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="../styles/index.css">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
-    rel="stylesheet">
 </head>
 
 <body>
@@ -30,39 +24,52 @@
       <h2>Sabor Peruano</h2>
     </div>
     <div class="navbar">
-      <h3>Inicio</h3>
-      <h3>Cardápio</h3>
-      <h3>Sobre</h3>
-      <h3>Contato</h3>
+      <a href="./index.html" class="nav-link">
+        <h3>Inicio</h3>
+      </a>
+      <a href=" ./cardapio.html" class="nav-link">
+        <h3>Cardápio</h3>
+      </a>
+      <a href=" ./sobre.html" class="nav-link">
+        <h3>Sobre</h3>
+      </a>
+      <a href=" ./contato.html" class="nav-link">
+        <h3>Contato</h3>
+      </a>
     </div>
   </header>
   <section class="hero">
     <h1>Sabor Peruano</h1>
     <h3>Descubra a autêntica culinária do Peru</h3>
-    <button>Ver Cardápio</button>
+    <a href="./cardapio.html"><button>Ver Cardápio</button></a>
   </section>
   <section class="highlights">
-    <div>
+    <div class="highlights-title">
       <h1>Pratos em Destaque</h1>
+      <div class="flag">
+        <div class="red-line"></div>
+        <div class="white-line"></div>
+        <div class="red-line"></div>
+      </div>
     </div>
-    <div class="highlight-section">
+    <div class="highlight-card-section">
       <div class="highlight-card">
-        <img class="hightlight-image" src="../assets/arrozChaufaFrango.jpg">
-        <div class="hightlight-title">
+        <img class="card-image" src="../assets/arrozChaufaFrango.jpg">
+        <div class="card-title">
           <h3>Arroz Chaufa de Frango</h3>
           <p>Arroz chaufa, frangos em cubos salteado, ovos mexidos, cebolinha e legumes</p>
         </div>
       </div>
       <div class="highlight-card">
-        <img class="hightlight-image" src="../assets/mostritoPeruano.png">
-        <div class="hightlight-title">
+        <img class="card-image" src="../assets/mostritoPeruano.png">
+        <div class="card-title">
           <h3>Mostrito Peruano</h3>
           <p>Frango crocante, batata frita, arroz chaufa, salada, maionese e molhos caseiros</p>
         </div>
       </div>
       <div class="highlight-card">
-        <img class="hightlight-image" src="../assets/ceviche.jpg">
-        <div class="hightlight-title">
+        <img class="card-image" src="../assets/ceviche.jpg">
+        <div class="card-title">
           <h3>Ceviche de Tilápia</h3>
           <p>Tilápia marinada no molho de limão e outros ingredientes, milho e batata doce</p>
         </div>
@@ -97,6 +104,7 @@
       <p>© 2025 Sabor Peruano. Todos os direitos reservados.</p>
     </div>
   </footer>
+  <script type="module" src="../scripts/main.js"></script>
 </body>
 
 </html>
