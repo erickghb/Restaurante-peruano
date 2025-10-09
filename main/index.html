@@ -15,6 +15,7 @@
     href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="../styles/index.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
@@ -53,22 +54,22 @@
       </div>
     </div>
     <div class="highlight-card-section">
-      <div class="highlight-card">
-        <img class="card-image" src="../assets/arrozChaufaFrango.jpg">
+      <div class="highlight-card" data-aos="fade-up" data-aos-duration="1000">
+        <img loading="lazy" class="card-image" src="../assets/arrozChaufaFrango.jpg">
         <div class="card-title">
           <h3>Arroz Chaufa de Frango</h3>
           <p>Arroz chaufa, frangos em cubos salteado, ovos mexidos, cebolinha e legumes</p>
         </div>
       </div>
-      <div class="highlight-card">
-        <img class="card-image" src="../assets/mostritoPeruano.png">
+      <div class="highlight-card" data-aos="fade-up" data-aos-duration="1000">
+        <img loading="lazy" class="card-image" src="../assets/mostritoPeruano.png">
         <div class="card-title">
           <h3>Mostrito Peruano</h3>
           <p>Frango crocante, batata frita, arroz chaufa, salada, maionese e molhos caseiros</p>
         </div>
       </div>
-      <div class="highlight-card">
-        <img class="card-image" src="../assets/ceviche.jpg">
+      <div class="highlight-card" data-aos="fade-up" data-aos-duration="1000">
+        <img loading="lazy" class="card-image" src="../assets/ceviche.jpg">
         <div class="card-title">
           <h3>Ceviche de Tilápia</h3>
           <p>Tilápia marinada no molho de limão e outros ingredientes, milho e batata doce</p>
@@ -90,14 +91,22 @@
       <div class="footer-info-column">
         <h3>Contato</h3>
         <ul>
-          <li>Endereço completo</li>
-          <li>Telefone</li>
-          <li>E-mail</li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Rua do Cafezal, conj. Cruzeiro do Sul Qd10, LT 57, Aparecida de Goiânia 74917070</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <p>(62) 8189-4205</p>
+          </li>
         </ul>
       </div>
       <div class="footer-info-column">
         <h3>Horários</h3>
-        <p>Horários de Atendimento</p>
+        <div class="info-line">
+          <i class="fa-solid fa-clock"></i>
+          <p>Horários de Atendimento</p>
+        </div>
       </div>
     </div>
     <div class="footer-copyright">
@@ -105,6 +114,11 @@
     </div>
   </footer>
   <script type="module" src="../scripts/main.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://kit.fontawesome.com/e69d4ea5ed.js" crossorigin="anonymous"></script>
+  <script>
+    AOS.init();
+  </script>
 </body>
 
 </html>

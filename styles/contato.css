@@ -1,0 +1,8 @@
+.contact-body {
+	padding: 4rem 4rem;
+	background-color: #f5f2e5;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}

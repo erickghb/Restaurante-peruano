@@ -3,6 +3,10 @@
 	margin: 0;
 }
 
+html {
+	scroll-behavior: smooth;
+}
+
 h1,
 h2,
 h3 {
@@ -199,6 +203,9 @@ footer {
 		gap: 1rem;
 		li {
 			list-style: none;
+			display: flex;
+			align-items: center;
+			gap: 1rem;
 		}
 	}
 }
@@ -206,7 +213,14 @@ footer {
 .footer-info-column {
 	display: flex;
 	flex-direction: column;
+	max-width: 25rem;
 	gap: 1.5rem;
+}
+
+.info-line {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
 }
 
 .footer-copyright {
