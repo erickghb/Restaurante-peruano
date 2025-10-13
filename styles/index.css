@@ -185,6 +185,10 @@ a {
 	}
 }
 
+.about-cta {
+	cursor: pointer;
+}
+
 footer {
 	background-color: #c02123;
 	display: flex;
