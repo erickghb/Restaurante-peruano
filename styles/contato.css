@@ -4,6 +4,7 @@
 	align-items: center;
 	width: 100%;
 	padding: 3rem 2rem;
+	box-sizing: border-box;
 }
 
 /* GRID DOS CARTÕES */
@@ -175,3 +176,29 @@
   padding-top: 1rem;
 }
 
+
+@media (max-width: 768px) {
+	.contact-container {
+		padding: 2rem 1rem;
+	}
+
+	.map-container {
+		height: 250px;
+	}
+
+	.footer {
+		padding: 2.5rem 1.5rem 1.5rem;
+	}
+
+	.footer-column {
+		flex-basis: 100%;
+	}
+}
+
+.contact-card,
+.contact-grid,
+.contact-map {
+	box-sizing: border-box;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}

@@ -236,3 +236,133 @@ footer {
 		font-size: 0.8rem;
 	}
 }
+
+/* ===== RESPONSIVO ===== */
+img {
+	max-width: 100%;
+}
+
+body {
+	overflow-x: clip;
+}
+
+.highlight-card-section {
+	flex-wrap: wrap;
+	gap: 2rem;
+}
+
+.card-image {
+	max-width: 100%;
+	object-fit: cover;
+}
+
+@media (max-width: 1024px) {
+	.header {
+		padding: 0.5rem 2rem;
+	}
+
+	.navbar {
+		gap: 1.5rem;
+	}
+
+	.highlights,
+	.call-to-action {
+		padding: 3rem 2rem;
+	}
+
+	.footer-info {
+		padding: 3rem 2rem;
+		gap: 2rem;
+	}
+}
+
+@media (max-width: 768px) {
+	.header {
+		flex-direction: column;
+		gap: 0.5rem;
+		padding: 0.75rem 1rem;
+
+		h2 {
+			font-size: 1.3rem;
+		}
+
+		h3 {
+			font-size: 1rem;
+		}
+	}
+
+	.header-title {
+		gap: 0.75rem;
+	}
+
+	.header-logo {
+		width: 56px;
+	}
+
+	.navbar {
+		width: 100%;
+		justify-content: center;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.5rem;
+	}
+
+	.nav-link h3 {
+		padding: 0.25rem 0;
+	}
+
+	.hero {
+		height: 70vh;
+		padding: 0 1.5rem;
+		text-align: center;
+
+		h1 {
+			font-size: 2.6rem;
+		}
+	}
+
+	.highlights {
+		padding: 3rem 1.25rem;
+	}
+
+	.highlights-title,
+	.menu-title,
+	.about-title,
+	.call-to-action {
+		text-align: center;
+	}
+
+	.highlights-title h1,
+	.menu-title h1,
+	.about-title h1,
+	.call-to-action h1 {
+		font-size: 1.8rem;
+	}
+
+	.highlight-card-section {
+		margin-top: 2rem;
+	}
+
+	.highlight-card {
+		width: 100%;
+		max-width: 22rem;
+	}
+
+	.card-image {
+		width: 100%;
+	}
+
+	.call-to-action {
+		height: auto;
+		padding: 3rem 1.5rem;
+	}
+
+	.footer-info {
+		flex-direction: column;
+		padding: 2.5rem 1.5rem;
+	}
+
+	.footer-copyright {
+		padding: 0 1rem 0.75rem;
+		text-align: center;
+	}
+}
